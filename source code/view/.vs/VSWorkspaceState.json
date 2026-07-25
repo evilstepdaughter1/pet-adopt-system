@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\dist",
+    "\\dist\\fonts",
+    "\\src",
+    "\\src\\assets",
+    "\\src\\router",
+    "\\src\\utils",
+    "\\src\\views",
+    "\\src\\views\\admin",
+    "\\src\\views\\register"
+  ],
+  "SelectedNode": "\\src",
+  "PreviewInSolutionExplorer": false
+}
